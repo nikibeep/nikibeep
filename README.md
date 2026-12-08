@@ -14,28 +14,21 @@
 
 - ⚡ Fun fact **resourceful and tech witty**
 
-<p align="left">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=nikibeep&show_icons=true&locale=en&layout=compact"
-    alt="Top Languages"
-  />
-</p>
-
-<!-- GitHub Stats -->
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=nikibeep&show_icons=true&locale=en"
-    alt="GitHub Stats"
-  />
-</p>
-
-<!-- GitHub Streak -->
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=nikibeep"
-    alt="GitHub Streak"
-  />
-</p>
-
-
-
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <b>Top Languages</b><br/>
+        <img src="https://github-stats-extended.vercel.app/api/top-langs?username=nikibeep&layout=compact&theme=tokyonight" height="180" />
+      </td>
+      <td align="center" width="33%">
+        <b>GitHub Stats</b><br/>
+        <img src="https://github-stats-extended.vercel.app/api?username=nikibeep&show_icons=true&theme=tokyonight" height="180" />
+      </td>
+      <td align="center" width="33%">
+        <b>GitHub Streak</b><br/>
+        <img src="https://streak-stats.demolab.com/?user=nikibeep&theme=tokyonight" height="180" />
+      </td>
+    </tr>
+  </table>
+</div>
